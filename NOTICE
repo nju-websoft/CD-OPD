@@ -1,0 +1,5 @@
+Copyright 2023-2024 Bytedance Ltd. and/or its affiliates
+
+opd/contextual_digest/losses.py: adapted from the verl token-level PPO surrogate.
+Copyright 2025 Bytedance Ltd. and/or its affiliates.
+Licensed under the Apache License, Version 2.0.

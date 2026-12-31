@@ -1,0 +1,7 @@
+{
+  "train": {
+    "repo_id": "open-r1/DAPO-Math-17k-Processed",
+    "revision": "31dd309567e3da778038cc87d868b6097a3ccf68",
+    "file": "en/train-00000-of-00001.parquet"
+  }
+}

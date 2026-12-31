@@ -1,0 +1,8 @@
+{
+  "micro_batch_size": 32,
+  "proposal_tokens": 1024,
+  "private_batch_size": 16,
+  "student_memory_fraction": 0.40,
+  "teacher_memory_fraction": 0.55,
+  "enforce_eager": false
+}
